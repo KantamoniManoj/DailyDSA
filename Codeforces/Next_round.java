@@ -13,7 +13,7 @@ public class Next_round {
         int min = arr[k - 1];
         int count = 0;
         for (int i = 0; i < n; i++) {
-            if (arr[i] >= min && min > 0) {
+            if (arr[i] >= min && arr[i] > 0) {
                 count++;
             }
         }
