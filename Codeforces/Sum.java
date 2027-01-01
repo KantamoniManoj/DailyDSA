@@ -10,9 +10,9 @@ public class Sum {
             int b = sc.nextInt();
             int c = sc.nextInt();
             if (a + b == c || a + c == b || b + c == a) {
-                System.out.println("YES ");
+                System.out.println("YES");
             } else {
-                System.out.println("NO ");
+                System.out.println("NO");
             }
         }
     }
